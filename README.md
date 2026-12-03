@@ -164,6 +164,7 @@ Cùng một nội dung, đặt ở nhiều file để mỗi tool tự đọc đ�
 ```
 references/   00-triage (phân loại site trước khi audit) + 9 checklist theo lĩnh vực, có 1 checklist cho mobile app
               10-generate-policy: hướng dẫn soạn chính sách bảo mật, form đồng ý từ kết quả quét
+              11-moit-filing: hướng dẫn thông báo, đăng ký nền tảng TMĐT với Bộ Công Thương
 scripts/      scan.sh: quét source code hoặc URL, phát hiện form/tracking/giỏ hàng/đăng nhập/AI/hosting,
               với mobile app: quyền truy cập, SDK tracking/quảng cáo, chức năng xóa tài khoản
               fetch-site.sh: tải trang công khai của một URL để scan.sh quét
